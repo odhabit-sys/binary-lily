@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Binary Lily</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="stage"><canvas id="c"></canvas></div>
+
+    <div id="ui">
+      <div class="title">binary lily <span id="clock">0.00s</span></div>
+      <input id="scrub" type="range" min="-1" max="19" step="0.01" value="0" />
+      <div class="row">
+        <button id="play">Pause</button>
+        <button id="restart">Restart</button>
+        <button id="film">Film mode</button>
+      </div>
+      <div class="row">
+        <label>Speed <input id="speed" type="range" min="0.25" max="2" step="0.05" value="1" /> <span id="speedv">1.00×</span></label>
+      </div>
+      <div class="row">
+        <label><input id="rotate" type="checkbox" checked /> Auto-rotate</label>
+        <label><input id="flip" type="checkbox" checked /> Live code</label>
+      </div>
+      <div class="row">
+        <label>Render
+          <select id="res">
+            <option value="fit">Fit window</option>
+            <option value="1080">1080 × 1920</option>
+          </select>
+        </label>
+        <button id="record">Record 1080×1920</button>
+      </div>
+      <div class="stats" id="stats"></div>
+      <div class="help">Space play/pause · R restart · F film mode · A rotate · ←/→ seek</div>
+    </div>
+    <div id="toast"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
